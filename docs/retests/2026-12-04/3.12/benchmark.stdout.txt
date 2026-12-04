@@ -1,0 +1,13 @@
+{
+  "component_id": 48,
+  "operations": 100,
+  "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+  "elapsed_ms": 39.33,
+  "budget_ms": 15000,
+  "passed": true,
+  "environment": {
+    "python": "3.12.12",
+    "system": "Darwin",
+    "architecture": "arm64"
+  }
+}

@@ -1,3 +1,5 @@
+Latest verification: [2026-12-04 hardening retest](retests/2026-12-04/REPORT.md). The original release evidence below is retained historically.
+
 # Local v0.1 verification — 2026-12-04
 
 Tested source: `5898242f1ad4935d2ffcb49590b40cff388d56f2`. Subsequent evidence/CI-only commits do not change runtime, tests, scripts or dependencies. [Specification](SPECIFICATION.md), [acceptance](ACCEPTANCE.md) and [security](../SECURITY.md) bound this release. Fixtures are original synthetic data; host/principal/availability/evidence assertions are trusted as documented.
