@@ -1,0 +1,13 @@
+{
+  "schema": "strategy-v1",
+  "name": "synthetic-trend",
+  "symbol": "SYN",
+  "mode": "trend",
+  "window": 2,
+  "threshold": "0.01",
+  "max_units": 2,
+  "max_order_units": 2,
+  "cost_bps": "10",
+  "timing": "close_to_next_event",
+  "route": "simulation"
+}

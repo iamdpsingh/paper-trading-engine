@@ -1,0 +1,8 @@
+{
+  "action": "configure",
+  "id": "configure-1",
+  "cash": "1000",
+  "fee_bps": "10",
+  "slippage_bps": "0",
+  "latency_ms": 100
+}

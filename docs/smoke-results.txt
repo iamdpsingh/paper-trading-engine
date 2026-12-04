@@ -1,0 +1,1 @@
+PASS: component 48 actual installed CLI, exact restart/reproduction and redacted failure; independent numerical/model cases are in the test suite
