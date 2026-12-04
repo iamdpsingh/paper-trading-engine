@@ -3,7 +3,7 @@
 from datetime import datetime, timedelta
 from decimal import ROUND_FLOOR, Decimal
 
-from .common import integer, num, obj, stamp, text
+from .common import digest, integer, num, obj, stamp, text
 from .runtime import Runtime
 
 
@@ -183,6 +183,10 @@ class Paper(Runtime):
                 order["filled"] += quantity
                 order["status"] = "filled" if order["filled"] == order["quantity"] else "partial"
                 fill_id = f"{identity}:{order['filled']}"
+                if len(fill_id) > 256:
+                    fill_id = "fill-sha256:" + digest(
+                        {"order_id": identity, "cumulative_quantity": order["filled"]}
+                    )
                 fill = {
                     "id": fill_id,
                     "order_id": identity,
